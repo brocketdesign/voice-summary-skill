@@ -1,0 +1,12 @@
+Thank you for downloading Voice Summary!
+
+This little skill turns text into natural spoken audio right inside Claude Code,
+using fal.ai's ElevenLabs Turbo v2.5 voice.
+
+Quick start:
+  1. cp -R voice-summary ~/.claude/skills/
+  2. cd ~/.claude/skills/voice-summary && npm install
+  3. cp .env.example .env  and paste your fal.ai key (https://fal.ai/dashboard/keys)
+  4. In Claude Code: "give me a voice summary of this."
+
+If it helped you, a rating on the product page means a lot. Enjoy!
